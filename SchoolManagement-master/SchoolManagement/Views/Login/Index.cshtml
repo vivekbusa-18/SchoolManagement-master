@@ -1,0 +1,54 @@
+﻿@model SchoolManagement.Models.Login
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="d-flex justify-content-center align-items-center" style="min-height: 90vh; background: linear-gradient(135deg, #4e73df, #224abe);">
+    <div class="card shadow-lg border-0 rounded-4" style="width: 380px;">
+        <div class="card-body p-4">
+            <div class="text-center mb-4">
+                <img src="~/images/school-logo.png" alt="Logo" style="width: 60px; height: 60px;" onerror="this.style.display='none'" />
+                <h4 class="mt-2 fw-bold text-primary">Course Management System</h4>
+                <p class="text-muted" style="font-size: 14px;">Please sign in to continue</p>
+            </div>
+
+            <form asp-action="Index" method="post">
+                <div class="mb-3">
+                    <label asp-for="Username" class="form-label fw-semibold">Name</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light"><i class="bi bi-person"></i></span>
+                        <input asp-for="Username" class="form-control" placeholder="Enter your Name" />
+                    </div>
+                    <span asp-validation-for="Username" class="text-danger small"></span>
+                </div>
+
+                <div class="mb-3">
+                    <label asp-for="Password" class="form-label fw-semibold">Password</label>
+                    <div class="input-group">
+                        <span class="input-group-text bg-light"><i class="bi bi-lock"></i></span>
+                        <input asp-for="Password" type="password" class="form-control" placeholder="Enter your password" />
+                    </div>
+                    <span asp-validation-for="Password" class="text-danger small"></span>
+                </div>
+
+                <div class="d-grid">
+                    <button type="submit" class="btn btn-primary fw-semibold">Login</button>
+                </div>
+
+                @if (ViewBag.ErrorMessage != null)
+                {
+                    <div class="alert alert-danger mt-3 text-center">@ViewBag.ErrorMessage</div>
+                }
+            </form>
+
+            <div class="text-center mt-4">
+                <p class="text-muted" style="font-size: 13px;">© @DateTime.Now.Year Course Management System</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* @section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.js"></script>
+} *@

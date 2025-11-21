@@ -1,0 +1,29 @@
+﻿@model SchoolManagement.Models.CourseModel
+@{
+    ViewData["Title"] = "Edit Course";
+}
+<h2>Edit Course</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="CourseId" />
+    <div class="mb-3">
+        <label>CourseName</label>
+        <input asp-for="CourseName" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label>Duration</label>
+        <input asp-for="Duration" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="VideoUrl" class="form-label">Video URL</label>
+        <input asp-for="VideoUrl" class="form-control" placeholder="Enter YouTube or Vimeo link" />
+        <span asp-validation-for="VideoUrl" class="text-danger"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label">Description</label>
+        <input asp-for="Description" class="form-control" placeholder="Enter Description" />
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Dashboard" asp-controller="AdminDashboard" class="btn btn-secondary">Cancel</a>
+</form>

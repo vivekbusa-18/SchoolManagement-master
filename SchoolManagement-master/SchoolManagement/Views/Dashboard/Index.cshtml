@@ -1,0 +1,31 @@
+﻿@model List<SchoolManagement.Models.CourseModel>
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3>Welcome, @ViewBag.Username!</h3>
+        <a asp-controller="Login" asp-action="Logout" class="btn btn-danger">Logout</a>
+    </div>
+
+    <div class="row g-4">
+        @foreach (var course in Model)
+        {
+            <div class="col-md-4 col-sm-6">
+                <div class="card shadow-sm h-100 border-0 rounded-4">
+                    <img src="@course.ImageUrl" class="card-img-top rounded-top-4" alt="@course.CourseName" style="height:200px; object-fit:cover;">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title text-primary fw-bold">@course.CourseName</h5>
+                        <p class="card-text text-muted flex-grow-1">@course.Description</p>
+                        <div class="d-flex justify-content-between align-items-center mt-2">
+                            <span class="badge bg-info text-dark">@course.Duration</span>
+                            <a asp-controller="Dashboard" asp-action="Details" asp-route-id="@course.CourseId" class="btn btn-sm btn-success">Watch Video</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

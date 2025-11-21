@@ -1,0 +1,28 @@
+﻿@model SchoolManagement.Models.CourseModel
+
+@{
+    ViewData["Title"] = Model.CourseName;
+}
+
+<div class="container mt-4">
+    <a asp-controller="Dashboard" asp-action="Index" class="btn btn-secondary mb-3">Back to Dashboard</a>
+
+    <div class="card shadow-sm border-0 rounded-4">
+        <img src="@Model.ImageUrl" class="card-img-top rounded-top-4" alt="@Model.CourseName" style="height:300px; object-fit:cover;">
+        <div class="card-body">
+            <h3 class="card-title text-primary fw-bold">@Model.CourseName</h3>
+            <p class="card-text">@Model.Description</p>
+            <span class="badge bg-info text-dark">@Model.Duration</span>
+
+            <div class="mt-4">
+                <h5>Course Video:</h5>
+                <div class="ratio ratio-16x9">
+                    <video controls>
+                        <source src="@Model.VideoUrl" type="video/mp4" />
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

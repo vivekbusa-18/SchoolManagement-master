@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\views\\course\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\views\\dashboard\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\views\\dashboard\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\models\\coursemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|c:\\users\\lenovo\\downloads\\schoolmanagement-master\\schoolmanagement-master\\schoolmanagement\\views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{14C287A7-739F-41FA-979A-50455D452490}|SchoolManagement\\SchoolManagement.csproj|solutionrelative:schoolmanagement\\views\\course\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SchoolManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SchoolManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T09:34:58.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SchoolManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SchoolManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T09:34:35.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Dashboard\\Details.cshtml",
+              "RelativeDocumentMoniker": "SchoolManagement\\Views\\Dashboard\\Details.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Dashboard\\Details.cshtml",
+              "RelativeToolTip": "SchoolManagement\\Views\\Dashboard\\Details.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T09:00:10.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "SchoolManagement\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "SchoolManagement\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAApwE4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:59:50.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CourseModel.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Models\\CourseModel.cs",
+              "RelativeDocumentMoniker": "SchoolManagement\\Models\\CourseModel.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Models\\CourseModel.cs",
+              "RelativeToolTip": "SchoolManagement\\Models\\CourseModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAxwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:46:11.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Course\\Create.cshtml",
+              "RelativeDocumentMoniker": "SchoolManagement\\Views\\Course\\Create.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Course\\Create.cshtml",
+              "RelativeToolTip": "SchoolManagement\\Views\\Course\\Create.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBMAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T08:45:04.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Course\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SchoolManagement\\Views\\Course\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Views\\Course\\Edit.cshtml",
+              "RelativeToolTip": "SchoolManagement\\Views\\Course\\Edit.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-04T08:44:49.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "SchoolManagement\\Controllers\\CourseController.cs",
+              "ToolTip": "C:\\Users\\lenovo\\Downloads\\SchoolManagement-master\\SchoolManagement-master\\SchoolManagement\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "SchoolManagement\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGQAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:37:37.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

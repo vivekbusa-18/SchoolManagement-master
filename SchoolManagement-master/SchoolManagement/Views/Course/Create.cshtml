@@ -1,0 +1,53 @@
+﻿@model SchoolManagement.Models.CourseModel
+@{
+    ViewData["Title"] = "Add Course";
+}
+<h2>Add Course</h2>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data" onsubmit="return validateForm();">
+    <div class="mb-3">
+        <label>Course Name</label>
+        <input asp-for="CourseName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Duration</label>
+        <input asp-for="Duration" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="VideoUrl" class="form-label">Video URL (optional)</label>
+        <input asp-for="VideoUrl" class="form-control" placeholder="Enter YouTube or Video link" />
+        <span asp-validation-for="VideoUrl" class="text-danger"></span>
+    </div>
+
+    <!-- New upload fields -->
+    <div class="mb-3">
+        <label asp-for="BannerImage" class="form-label">Banner Image</label>
+        <input asp-for="BannerImage" type="file" class="form-control" accept="image/*" />
+        <span asp-validation-for="BannerImage" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="VideoFile" class="form-label">Upload Video</label>
+        <input asp-for="VideoFile" type="file" class="form-control" accept="video/*" />
+        <span asp-validation-for="VideoFile" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Add</button>
+    <a asp-action="Dashboard" asp-controller="AdminDashboard" class="btn btn-secondary">Cancel</a>
+</form>
+
+<script>
+    function validateForm() {
+        const coursename = document.querySelector('[name="CourseName"]').value.trim();
+        const duration = document.querySelector('[name="Duration"]').value.trim();
+
+        if (!coursename || !duration) {
+            alert("All fields are required: CourseName, Duration.");
+            return false;
+        }
+
+        return true;
+    }
+</script>

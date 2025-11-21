@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container mt-4">
+    <h2>Welcome, @ViewBag.AdminUsername</h2>
+    <p>This is your admin dashboard. You can manage courses, students, and more here.</p>
+
+    <a asp-controller="Admin" asp-action="Logout" class="btn btn-danger">Logout</a>
+
+    <hr />
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <a asp-controller="Course" asp-action="Index" class="btn btn-primary w-100">
+                Manage Courses
+            </a>
+        </div>
+        <div class="col-md-4 mb-3">
+            <a asp-controller="Student" asp-action="Index" class="btn btn-success w-100">
+                Manage Students
+            </a>
+        </div>
+        <div class="col-md-4 mb-3">
+            <a asp-controller="Admin" asp-action="Settings" class="btn btn-warning w-100">
+                Settings
+            </a>
+        </div>
+    </div>
+</div>

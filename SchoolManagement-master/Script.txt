@@ -1,0 +1,38 @@
+
+
+   USE SchoolDB;
+
+
+   CREATE TABLE Students (
+    StudentId INT PRIMARY KEY IDENTITY(1,1),
+    StudentName NVARCHAR(100),
+    Email NVARCHAR(100),
+    Phone NVARCHAR(20)
+);
+
+
+
+   CREATE TABLE Courses (
+    CourseId INT IDENTITY(1,1) PRIMARY KEY,
+    Course NVARCHAR(100),
+    Duration NVARCHAR(100),
+    
+);
+
+
+
+ CREATE TABLE Teachers (
+    TeacherId INT PRIMARY KEY IDENTITY(1,1),
+    Name NVARCHAR(100) NOT NULL,
+    Course NVARCHAR(100) NOT NULL,
+    Age INT NOT NULL
+);
+
+
+
+CREATE TABLE Enrollments (
+    EId INT IDENTITY(1,1) PRIMARY KEY,
+    StudentName NVARCHAR(100),
+    Course NVARCHAR(100),
+    EnrollDate DATE
+);
